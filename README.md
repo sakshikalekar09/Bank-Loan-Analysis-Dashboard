@@ -83,5 +83,10 @@ Details Dashboard:
 
 The dashboard provides an interactive view of bank loan applications, loan funding, repayments, good and bad loan performance, geographical distribution, and individual loan details.
 
+![Dashboard Screenshot](Best%20Worst%20Seller.jpeg) 
+
+![Dashboard Screenshot](Best%20Worst%20Seller.jpeg) 
+
+![Dashboard Screenshot](Best%20Worst%20Seller.jpeg) 
 
 
