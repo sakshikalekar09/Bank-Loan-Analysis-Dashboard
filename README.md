@@ -87,6 +87,6 @@ The dashboard provides an interactive view of bank loan applications, loan fundi
 
 ![Dashboard Screenshot](Overview.jpeg) 
 
-![Dashboard Screenshot](Best%20Worst%20Seller.jpeg) 
+![Dashboard Screenshot](Details.jpeg) 
 
 
